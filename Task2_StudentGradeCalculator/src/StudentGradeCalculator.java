@@ -1,8 +1,5 @@
-/* 🧮 Task 2 — Student Grade Calculator
-Requirement: Take marks (out of 100), calculate total, average %, and grade; display neatly.*/
 
 import java.util.*;
-
 public class StudentGradeCalculator {
 
     static class Result {
